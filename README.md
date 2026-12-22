@@ -1,5 +1,7 @@
 # Debriefing MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-0xrome-debriefing-mcp-9c3c8605/badge.svg)](https://www.tensorblock.co/mcp/servers/github-0xrome-debriefing-mcp-9c3c8605)
+
 Debriefing is competitive intelligence for B2B teams. It watches your competitors, finds their moves (a price change, a launch, a new hire), and backs every signal with the source evidence. This MCP server lets Claude, ChatGPT, Cursor, and any other MCP client work on a Debriefing workspace.
 
 This repository holds the public listing for the server: this README and `server.json` for the [official MCP Registry](https://registry.modelcontextprotocol.io). The server itself is hosted. There is nothing to install or run.
